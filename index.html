@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gbandja Source — Ferme aquacole d'excellence</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <svg class="logo-fish" viewBox="0 0 48 32" fill="none">
+          <path d="M6 16c0 0 6-10 18-10s18 10 18 10-6 10-18 10S6 16 6 16z" fill="currentColor" opacity=".18"/>
+          <path d="M6 16c0 0 6-10 18-10s18 10 18 10-6 10-18 10S6 16 6 16z" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="30" cy="13" r="2.5" fill="currentColor"/>
+          <path d="M42 16l6-5M42 16l6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Gbandja <b>Source</b></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#activites">Activités</a></li>
+        <li><a href="#bassins">Bassins</a></li>
+        <li><a href="#especes">Espèces</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Nous contacter</a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer">
+      <ul>
+        <li><a href="#accueil" onclick="closeDrawer()">Accueil</a></li>
+        <li><a href="#activites" onclick="closeDrawer()">Activités</a></li>
+        <li><a href="#bassins" onclick="closeDrawer()">Bassins</a></li>
+        <li><a href="#especes" onclick="closeDrawer()">Espèces</a></li>
+        <li><a href="#galerie" onclick="closeDrawer()">Galerie</a></li>
+        <li><a href="#contact" onclick="closeDrawer()">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="accueil">
+    <div class="hero-media">
+      <img
+        src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1920&q=85"
+        alt="Poissons tropicaux sous l'eau"
+        class="hero-img"
+        id="heroImg"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Aquaculture durable · Centrafrique</span>
+      <h1 class="hero-title">
+        L'art de<br/>
+        <em>l'élevage</em><br/>
+        aquatique
+      </h1>
+      <p class="hero-sub">
+        Ferme piscicole moderne nichée au cœur de la forêt Centrafricaine.<br/>
+        Des poissons élevés naturellement, récoltés avec soin.
+      </p>
+      <div class="hero-btns">
+        <a href="#activites" class="btn-main">Découvrir</a>
+        <a href="#galerie" class="btn-ghost">Voir la galerie</a>
+      </div>
+    </div>
+    <div class="hero-stats-bar">
+      <div class="hstat">
+        <strong class="count" data-to="15">0</strong>
+        <span>Bassins actifs</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <strong class="count" data-to="8">0</strong>
+        <span>Espèces élevées</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <strong class="count" data-to="500">0</strong>
+        <span>Tonnes / an</span>
+      </div>
+      <div class="hstat-sep"></div>
+      <div class="hstat">
+        <strong class="count" data-to="16">0</strong>
+        <span>Ans d'expérience</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT STRIP ── -->
+  <section class="about-strip">
+    <div class="about-strip-inner">
+      <div class="about-text" data-reveal>
+        <span class="label">Notre mission</span>
+        <h2>Une pisciculture <em>respectueuse</em> de la nature</h2>
+        <p>
+          Depuis 2009, la Ferme Gbandja allie tradition Centrafricaine 
+          et techniques modernes pour produire des poissons d'eau douce 
+          de haute qualité, dans le respect total des écosystèmes locaux.
+        </p>
+        <a href="#activites" class="btn-outline">En savoir plus</a>
+      </div>
+      <div class="about-images" data-reveal data-delay="150">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=800&q=80" alt="Poissons dans un bassin" />
+        </div>
+        <div class="about-img-sm">
+          <img src="https://images.unsplash.com/photo-1566438480900-0609be27a4be?auto=format&fit=crop&w=400&q=80" alt="Bassin de pisciculture" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ACTIVITIES ── -->
+  <section class="section" id="activites">
+    <div class="wrap">
+      <div class="sh" data-reveal>
+        <span class="label">Ce que nous faisons</span>
+        <h2>Nos Activités</h2>
+        <p>De la ponte à la livraison, nous maîtrisons chaque étape avec passion et rigueur.</p>
+      </div>
+      <div class="act-grid">
+        <div class="act-card" data-reveal data-delay="0">
+          <div class="act-num">01</div>
+          <div class="act-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M12 2C12 2 5 8 5 14a7 7 0 0014 0C19 8 12 2 12 2z"/>
+            </svg>
+          </div>
+          <h3>Alevinage</h3>
+          <p>Production de larves et d'alevins sains en bassins de nurserie sécurisés, avec suivi individuel de chaque lot.</p>
+        </div>
+        <div class="act-card" data-reveal data-delay="80">
+          <div class="act-num">02</div>
+          <div class="act-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <rect x="2" y="9" width="20" height="11" rx="3"/>
+              <path d="M8 9V7a4 4 0 018 0v2"/>
+            </svg>
+          </div>
+          <h3>Grossissement</h3>
+          <p>Élevage intensif en grands bassins naturels avec alimentation contrôlée et aération continue.</p>
+        </div>
+        <div class="act-card" data-reveal data-delay="160">
+          <div class="act-num">03</div>
+          <div class="act-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3>Contrôle qualité</h3>
+          <p>Analyse quotidienne du pH, oxygène, température pour garantir la santé optimale des poissons.</p>
+        </div>
+        <div class="act-card" data-reveal data-delay="240">
+          <div class="act-num">04</div>
+          <div class="act-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2M3 8h2m0 0V6a2 2 0 012-2h8a2 2 0 012 2v2m-12 0v8a2 2 0 002 2h8a2 2 0 002-2V8H5z"/>
+            </svg>
+          </div>
+          <h3>Transformation</h3>
+          <p>Unité de fumage, séchage et conditionnement sous vide aux normes sanitaires internationales.</p>
+        </div>
+        <div class="act-card" data-reveal data-delay="320">
+          <div class="act-num">05</div>
+          <div class="act-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+            </svg>
+          </div>
+          <h3>Distribution</h3>
+          <p>Livraison directe sur marchés, restaurants et hôtels pour une fraîcheur irréprochable.</p>
+        </div>
+        <div class="act-card" data-reveal data-delay="400">
+          <div class="act-num">06</div>
+          <div class="act-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h3>Formation</h3>
+          <p>Programmes de formation pratique pour jeunes pisciculteurs souhaitant se lancer en aquaculture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BASSINS ── -->
+  <section class="section bg-deep" id="bassins">
+    <div class="wrap">
+      <div class="sh sh-light" data-reveal>
+        <span class="label">Infrastructure</span>
+        <h2>Nos Bassins</h2>
+        <p>15 bassins sur 5 hectares, conçus pour optimiser la croissance des poissons en harmonie avec la nature.</p>
+      </div>
+      <div class="bassins-layout">
+        <div class="bassin-feature" data-reveal>
+          <div class="bassin-photo">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=900&q=80" alt="Vue aérienne des bassins" />
+            <div class="bassin-badge">
+              <span>Bassin Principal</span>
+              <b>2 000 m²</b>
+            </div>
+          </div>
+        </div>
+        <div class="bassin-details" data-reveal data-delay="120">
+          <h3>Une infrastructure <em>pensée</em> pour la vie aquatique</h3>
+          <p>
+            Nos bassins sont alimentés par des sources naturelles, 
+            avec un renouvellement continu de l'eau et des systèmes d'aération douce. 
+            Chaque bassin est dimensionné selon la phase d'élevage.
+          </p>
+          <div class="specs-list">
+            <div class="spec">
+              <div class="spec-val">500–2 000 m²</div>
+              <div class="spec-key">Surface par bassin</div>
+            </div>
+            <div class="spec">
+              <div class="spec-val">1,2–2 m</div>
+              <div class="spec-key">Profondeur</div>
+            </div>
+            <div class="spec">
+              <div class="spec-val">26–30 °C</div>
+              <div class="spec-key">Température optimale</div>
+            </div>
+            <div class="spec">
+              <div class="spec-val">6,5–7,5</div>
+              <div class="spec-key">pH contrôlé</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bassin type cards -->
+      <div class="bassin-types" data-reveal>
+        <div class="btype">
+          <div class="btype-img">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=600&q=80" alt="Nurserie alevins" />
+          </div>
+          <div class="btype-body">
+            <span class="btype-tag">3 bassins · 50–100 m²</span>
+            <h4>Nurserie</h4>
+            <p>
+              Bassins dédiés aux larves et alevins de 0 à 3 mois 
+              dans un environnement ultra-contrôlé.
+            </p>
+          </div>
+        </div>
+        <div class="btype">
+          <div class="btype-img">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=80" alt="Pré-grossissement" />
+          </div>
+          <div class="btype-body">
+            <span class="btype-tag">5 bassins · 200–500 m²</span>
+            <h4>Pré-grossissement</h4>
+            <p>Phase de transition entre nurserie et grossissement pour les juvéniles de 3 à 6 mois.</p>
+          </div>
+        </div>
+        <div class="btype">
+          <div class="btype-img">
+            <img src="https://images.unsplash.com/photo-1566438480900-0609be27a4be?auto=format&fit=crop&w=600&q=80" alt="Bassins de grossissement" />
+          </div>
+          <div class="btype-body">
+            <span class="btype-tag">7 bassins · 500–2 000 m²</span>
+            <h4>Grossissement</h4>
+            <p>Grands bassins pour l'élevage jusqu'à la taille commerciale (400 g–1 kg).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ESPÈCES ── -->
+  <section class="section" id="especes">
+    <div class="wrap">
+      <div class="sh" data-reveal>
+        <span class="label">Biodiversité</span>
+        <h2>Espèces Élevées</h2>
+        <p>
+          Une sélection d'espèces adaptées au climat Centrafricain, 
+          riches en protéines et appréciées pour leur saveur.
+        </p>
+      </div>
+      <div class="species-list">
+        <div class="sp-item" data-reveal data-delay="0">
+          <div class="sp-photo">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=80" alt="Tilapia du Nil" />
+            <div class="sp-overlay">
+              <span>Espèce principale · 90% production</span>
+            </div>
+          </div>
+          <div class="sp-info">
+            <div class="sp-badge primary">Espèce principale</div>
+            <h3>Tilapia du Nil</h3>
+            <p class="sp-latin"><em>Oreochromis niloticus</em></p>
+            <p>
+              Robuste et à croissance rapide, le Tilapia du Nil est notre espèce vedette. 
+              Très apprécié au Gabon pour sa chair blanche et délicate, 
+              il atteint la taille marchande en 8 à 10 mois.
+            </p>
+            <div class="sp-bar-wrap">
+              <span>Taux de production</span>
+              <div class="sp-bar"><div class="sp-fill" data-w="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sp-item sp-reverse" data-reveal data-delay="0">
+          <div class="sp-photo">
+            <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=700&q=80" alt="Carpe commune" />
+            <div class="sp-overlay">
+              <span>Populaire · 70% production</span>
+            </div>
+          </div>
+          <div class="sp-info">
+            <div class="sp-badge secondary">Populaire</div>
+            <h3>Carpe Commune</h3>
+            <p class="sp-latin"><em>Cyprinus carpio</em></p>
+            <p>
+              La carpe est une espèce omnivore très adaptable. 
+              Elle valorise les matières organiques des bassins 
+              et cohabite parfaitement avec le tilapia en polyculture.
+            </p>
+            <div class="sp-bar-wrap">
+              <span>Taux de production</span>
+              <div class="sp-bar"><div class="sp-fill" data-w="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sp-item" data-reveal data-delay="0">
+          <div class="sp-photo">
+            <img src="https://images.unsplash.com/photo-1574781330855-d0db8cc6a79c?auto=format&fit=crop&w=700&q=80" alt="Silure africain" />
+            <div class="sp-overlay">
+              <span>Rustique · 60% production</span>
+            </div>
+          </div>
+          <div class="sp-info">
+            <div class="sp-badge tertiary">Rustique</div>
+            <h3>Silure Africain</h3>
+            <p class="sp-latin"><em>Clarias gariepinus</em></p>
+            <p>
+              Très résistant aux variations de qualité de l'eau, 
+              le silure africain est idéal pour les bassins de grossissement intensif. 
+              Sa chair ferme est très prisée fumée.
+            </p>
+            <div class="sp-bar-wrap">
+              <span>Taux de production</span>
+              <div class="sp-bar"><div class="sp-fill" data-w="60"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALERIE ── -->
+  <section class="section bg-sand" id="galerie">
+    <div class="wrap">
+      <div class="sh" data-reveal>
+        <span class="label">Galerie</span>
+        <h2>La Ferme en Images</h2>
+        <p>Découvrez nos installations, nos équipes et la vie de nos bassins au fil des saisons.</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" data-reveal>
+      <div class="gm-item gm-tall" data-idx="0">
+        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80" alt="Vue aérienne des bassins" loading="lazy" />
+        <div class="gm-cap">Vue aérienne des bassins</div>
+      </div>
+      <div class="gm-item" data-idx="1">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80" alt="Tilapia dans l'eau" loading="lazy" />
+        <div class="gm-cap">Tilapia du Nil</div>
+      </div>
+      <div class="gm-item" data-idx="2">
+        <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80" alt="Banc de poissons" loading="lazy" />
+        <div class="gm-cap">Nurserie d'alevins</div>
+      </div>
+      <div class="gm-item gm-wide" data-idx="3">
+        <img src="https://images.unsplash.com/photo-1566438480900-0609be27a4be?auto=format&fit=crop&w=1000&q=80" alt="Bassin au coucher du soleil" loading="lazy" />
+        <div class="gm-cap">Bassin principal</div>
+      </div>
+      <div class="gm-item" data-idx="4">
+        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80" alt="Récolte fraîche" loading="lazy" />
+        <div class="gm-cap">Récolte du jour</div>
+      </div>
+      <div class="gm-item" data-idx="5">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Notre équipe" loading="lazy" />
+        <div class="gm-cap">Notre équipe</div>
+      </div>
+      <div class="gm-item gm-tall" data-idx="6">
+        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=600&q=80" alt="Poisson en gros plan" loading="lazy" />
+        <div class="gm-cap">Contrôle sanitaire</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESSUS ── -->
+  <section class="section" id="processus">
+    <div class="wrap">
+      <div class="sh" data-reveal>
+        <span class="label">Cycle de production</span>
+        <h2>Du Bassin à Votre Table</h2>
+        <p>Un processus rigoureux et transparent pour vous garantir qualité et traçabilité.</p>
+      </div>
+      <div class="process-flow">
+        <div class="pf-item" data-reveal data-delay="0">
+          <div class="pf-num">1</div>
+          <div class="pf-body">
+            <h4>Ponte & Incubation</h4>
+            <p>Sélection des géniteurs et incubation contrôlée des œufs.</p>
+            <span class="pf-dur">2–4 jours</span>
+          </div>
+        </div>
+        <div class="pf-arrow" data-reveal data-delay="60">→</div>
+        <div class="pf-item" data-reveal data-delay="120">
+          <div class="pf-num">2</div>
+          <div class="pf-body">
+            <h4>Nurserie</h4>
+            <p>Élevage des larves et alevins dans des bassins sécurisés.</p>
+            <span class="pf-dur">0–3 mois</span>
+          </div>
+        </div>
+        <div class="pf-arrow" data-reveal data-delay="180">→</div>
+        <div class="pf-item" data-reveal data-delay="240">
+          <div class="pf-num">3</div>
+          <div class="pf-body">
+            <h4>Grossissement</h4>
+            <p>Élevage intensif jusqu'à la taille commerciale cible.</p>
+            <span class="pf-dur">3–12 mois</span>
+          </div>
+        </div>
+        <div class="pf-arrow" data-reveal data-delay="300">→</div>
+        <div class="pf-item" data-reveal data-delay="360">
+          <div class="pf-num">4</div>
+          <div class="pf-body">
+            <h4>Récolte & Conditionnement</h4>
+            <p>Pêche, tri, pesage et conditionnement hygiénique.</p>
+            <span class="pf-dur">Jour J</span>
+          </div>
+        </div>
+        <div class="pf-arrow" data-reveal data-delay="420">→</div>
+        <div class="pf-item" data-reveal data-delay="480">
+          <div class="pf-num">5</div>
+          <div class="pf-body">
+            <h4>Distribution</h4>
+            <p>Livraison en chambre froide pour une fraîcheur maximale.</p>
+            <span class="pf-dur">J+1</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section bg-deep" id="contact">
+    <div class="wrap">
+      <div class="sh sh-light" data-reveal>
+        <span class="label">Contactez-nous</span>
+        <h2>Parlons de votre projet</h2>
+        <p>Achat, partenariat, formation ou visite guidée — nous répondons sous 24 heures.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-left" data-reveal>
+          <div class="cinfo-block">
+            <div class="cinfo-item">
+              <div class="cinfo-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <h5>Adresse</h5>
+                <p>Route de la Kassaï, Centrafrique</p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <h5>Téléphone</h5>
+                <p>+241 01 23 45 67</p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <h5>Email</h5>
+                <p>contact@gbandja-source.ga</p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <h5>Horaires</h5>
+                <p>Lun–Sam : 7h00–18h00<br/>Dim : 8h00–13h00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" data-reveal data-delay="120" onsubmit="handleForm(event)">
+          <div class="frow">
+            <div class="fg">
+              <label>Nom complet</label>
+              <input type="text" placeholder="Votre nom" required />
+            </div>
+            <div class="fg">
+              <label>Email</label>
+              <input type="email" placeholder="votre@email.com" required />
+            </div>
+          </div>
+          <div class="fg">
+            <label>Sujet</label>
+            <select>
+              <option value="">Choisir un sujet</option>
+              <option>Achat de poissons</option>
+              <option>Commande en gros</option>
+              <option>Formation pisciculture</option>
+              <option>Visite guidée</option>
+              <option>Partenariat</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Décrivez votre demande..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            Envoyer le message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-ok" id="formOk">Message envoyé avec succès. Nous vous répondrons sous 24h.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo">
+          <svg class="logo-fish" viewBox="0 0 48 32" fill="none">
+            <path d="M6 16c0 0 6-10 18-10s18 10 18 10-6 10-18 10S6 16 6 16z" fill="currentColor" opacity=".18"/>
+            <path d="M6 16c0 0 6-10 18-10s18 10 18 10-6 10-18 10S6 16 6 16z" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="30" cy="13" r="2.5" fill="currentColor"/>
+            <path d="M42 16l6-5M42 16l6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Gbandja <b>Source</b></span>
+        </a>
+        <p>Ferme aquacole d'excellence au cœur de la Centrafrique. Produits frais, durables et traçables depuis 2009.</p>
+      </div>
+      <div class="footer-nav">
+        <div class="fcol">
+          <h6>Navigation</h6>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#activites">Activités</a></li>
+            <li><a href="#bassins">Bassins</a></li>
+            <li><a href="#especes">Espèces</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+          </ul>
+        </div>
+        <div class="fcol">
+          <h6>Produits</h6>
+          <ul>
+            <li><a href="#">Tilapia frais</a></li>
+            <li><a href="#">Carpe fraîche</a></li>
+            <li><a href="#">Silure fumé</a></li>
+            <li><a href="#">Alevins</a></li>
+            <li><a href="#">Vente en gros</a></li>
+          </ul>
+        </div>
+        <div class="fcol">
+          <h6>Services</h6>
+          <ul>
+            <li><a href="#">Formation</a></li>
+            <li><a href="#">Conseil technique</a></li>
+            <li><a href="#">Visite guidée</a></li>
+            <li><a href="#">Partenariat</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <p>© 2026 Gbandja Source · Tous droits réservés</p>
+      <p>Aquaculture durable au service de la Centrafrique</p>
+    </div>
+  </footer>
+
+  <!-- ── LIGHTBOX ── -->
+  <div class="lb" id="lb" onclick="lbClose()">
+    <button class="lb-x" onclick="lbClose()">✕</button>
+    <button class="lb-prev" onclick="event.stopPropagation();lbNav(-1)">&#8249;</button>
+    <div class="lb-img" id="lbImg" onclick="event.stopPropagation()"></div>
+    <button class="lb-next" onclick="event.stopPropagation();lbNav(1)">&#8250;</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
